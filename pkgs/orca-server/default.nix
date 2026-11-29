@@ -3,10 +3,11 @@
   stdenvNoCC,
   buildFHSEnv,
   fetchurl,
+  pins ? builtins.fromJSON (builtins.readFile ./pins.json),
 }:
 let
   pname = "orca-server";
-  version = "1.4.282";
+  inherit (pins) version;
 
   unwrapped = stdenvNoCC.mkDerivation {
     pname = "${pname}-unwrapped";
@@ -14,7 +15,7 @@ let
 
     src = fetchurl {
       url = "https://github.com/stablyai/orca/releases/download/v${version}/orca-server-linux-x64.tar.gz";
-      hash = "sha256-CuCedX5dPIbE57lgNkUhpmiNuE1zvevOwZXcZYr4EjA=";
+      inherit (pins) hash;
     };
 
     dontBuild = true;
