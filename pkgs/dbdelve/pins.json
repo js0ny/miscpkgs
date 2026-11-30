@@ -1,16 +1,16 @@
 {
-  "version": "0.7.3",
-  "rev": "64f250252e3dce28bab627232b4bb2b805cd7548",
-  "hash": "sha256-oL42BRIemE/5oXWJJCFX1AmKE/Pz71E6cHr/1eUn+as=",
-  "cargoHash": "sha256-cg7Y55iCVRvFXiteBmKcV8WWzmL4f4HUfgnz8XyBCYY=",
+  "version": "0.8.0",
+  "rev": "f890ed411189a98b89b7e3e64e9a91b09523a5cf",
+  "hash": "sha256-P/qi11q75R1p9Jv8/oLOiJGpGoJjSQ9xfSGSqJeb6X4=",
+  "cargoHash": "sha256-vetIWgnB8AY/bZhGqgSyI70z0TaMlxH3dFQ93pVCVew=",
   "releaseAssets": {
     "x86_64-linux": {
-      "url": "https://github.com/ShayanAbbas1/dbdelve/releases/download/v0.7.3/dbdelve-0.7.3-linux-x86_64.tar.gz",
-      "hash": "sha256-XFi72qGNGsAKXUAi5/S1E/TTvJBTkJfuiwUmCO3VPfI="
+      "url": "https://github.com/ShayanAbbas1/dbdelve/releases/download/v0.8.0/dbdelve-0.8.0-linux-x86_64.tar.gz",
+      "hash": "sha256-JvUw1gqtSdtsS4COMh2KEnk2agbK849Fd9cIuhRrz9s="
     },
     "aarch64-linux": {
-      "url": "https://github.com/ShayanAbbas1/dbdelve/releases/download/v0.7.3/dbdelve-0.7.3-linux-aarch64.tar.gz",
-      "hash": "sha256-aBKMMDw9Yoglp8TVgk2Jl9dZRFsmmGJdp+g+dQTXOGw="
+      "url": "https://github.com/ShayanAbbas1/dbdelve/releases/download/v0.8.0/dbdelve-0.8.0-linux-aarch64.tar.gz",
+      "hash": "sha256-3TqFOQnAe6CIG/p4Vlttv/ZjZ2niR2b/zB//5PfARWI="
     }
   }
 }

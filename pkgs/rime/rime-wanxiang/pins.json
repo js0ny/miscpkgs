@@ -1,11 +1,11 @@
 {
-  "version": "18.2.0",
+  "version": "18.2.1",
   "flypy": {
-    "url": "https://github.com/amzxyz/rime-wanxiang/releases/download/v18.2.0/rime-wanxiang-flypy-fuzhu.zip",
-    "hash": "sha256-ACdenBHx+EPdc+P+KICraCkYUM+TvmdyS/K8fz/ZnhY="
+    "url": "https://github.com/amzxyz/rime-wanxiang/releases/download/v18.2.1/rime-wanxiang-flypy-fuzhu.zip",
+    "hash": "sha256-xQlH6/mcdIQ+EXWkbTvcSNcZrSsfXfUftgzElMm+EP4="
   },
   "zrm": {
-    "url": "https://github.com/amzxyz/rime-wanxiang/releases/download/v18.2.0/rime-wanxiang-zrm-fuzhu.zip",
-    "hash": "sha256-WeajVMd9cYoOlPszTcjn2W6JPiwIuo//DyEMrHQyPAA="
+    "url": "https://github.com/amzxyz/rime-wanxiang/releases/download/v18.2.1/rime-wanxiang-zrm-fuzhu.zip",
+    "hash": "sha256-gJUe1ZX6vGIAQbqVmPBAQGz/cdZBW2S684WnDykw8ZI="
   }
 }
