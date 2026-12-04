@@ -20,6 +20,22 @@ vimUtils.buildVimPlugin {
   # requireable module; it asserts on arg[1] at load time.
   nvimSkipModules = [ "flash-any.build_worker" ];
 
+  # Upstream: https://github.com/dirichy/flash-any.nvim. The dictionary worker
+  # only restores 'runtimepath', but under Home Manager/nixpkgs wrappers plugin
+  # modules resolve via 'packpath', which stays empty under `nvim --clean`;
+  # pass it along so require("flash-any.build") works in the worker.
+  postPatch = ''
+    substituteInPlace lua/flash-any/build.lua \
+      --replace-fail "runtimepath = vim.o.runtimepath })" \
+        "runtimepath = vim.o.runtimepath, packpath = vim.o.packpath })"
+    substituteInPlace lua/flash-any/build_worker.lua \
+      --replace-fail "vim.o.runtimepath = request.runtimepath" \
+        "vim.o.runtimepath = request.runtimepath
+if request.packpath then
+	vim.o.packpath = request.packpath
+end"
+  '';
+
   # Upstream dropped its Makefile: lua/flash-any/compiler.lua compiles the C core
   # inside Neovim on first use. Mirror that command so the store ships a prebuilt
   # native.so instead of attempting a read-only rebuild at runtime.
