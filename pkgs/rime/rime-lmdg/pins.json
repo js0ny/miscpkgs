@@ -1,10 +1,10 @@
 {
   "hans": {
     "url": "https://github.com/amzxyz/RIME-LMDG/releases/download/LTS/wanxiang-lts-zh-hans.gram",
-    "hash": "sha256-6d3VAbfVNrxeoTRvj5AK5JpxmgW+NJ4KF8sn5xcUPKU="
+    "hash": "sha256-n1Ib22c81rddSMcglVtP3MwNzfdGveYFuBACblREii8="
   },
   "hant": {
     "url": "https://github.com/amzxyz/RIME-LMDG/releases/download/LTS/wanxiang-lts-zh-hant.gram",
-    "hash": "sha256-D+bCcT8h0Zl5mt0dYxR8v+zjrOYQ6WISGZbC117/PyM="
+    "hash": "sha256-X/GLWySRtQTHx1Kq1R3rcfgI5qi90W4KScCktIQxZyY="
   }
 }

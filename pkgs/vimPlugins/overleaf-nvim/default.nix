@@ -25,7 +25,7 @@ vimUtils.buildVimPlugin {
     postPatch = ''
       cp ${./package-lock.json} package-lock.json
     '';
-    hash = "sha256-4KZjKEuw0QdM9JAlsvQWQjKLPD5lSOxDHp38HATOl20=";
+    hash = "sha256-dQnnmoYMVU9SxtQeUpzwIQTtK5t4U80gutKMFvX3oyQ=";
   };
   npmRoot = "node";
   makeCacheWritable = true;
