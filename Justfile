@@ -26,4 +26,4 @@ check:
     NIXPKGS_ALLOW_UNFREE=1 nix flake check --impure
 
 update-zhihu:
-    curl https://developer-cdn.zhihu.com/zhihu-cli/releases/stable/manifest.json -Lo ./pkgs/zhihu-cli/manifest.json
+    nix shell --inputs-from path:. nixpkgs#python3 --command python3 ./helper/update zhihu-cli

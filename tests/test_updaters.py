@@ -32,6 +32,7 @@ m365 = load_updater("m365")
 msd_lite = load_updater("msd_lite")
 proton = load_updater("proton-drive-cli")
 noname = load_updater("noname")
+zhihu = load_updater("zhihu-cli")
 SOURCE_HASH = "sha256-" + "A" * 43 + "="
 DEPENDENCY_HASH = "sha256-" + "B" * 43 + "="
 REV = "a" * 40
@@ -93,6 +94,21 @@ class UpdaterTests(unittest.TestCase):
         ):
             proton.main()
         self.assertEqual(self.pins_file.read_bytes(), self.original)
+
+    def test_zhihu_only_replaces_manifest_after_validating_artifacts(self):
+        target = self.package / "manifest.json"
+        manifest = json.loads((zhihu.PACKAGE_DIR / "manifest.json").read_text())
+        with (
+            patch.object(zhihu, "PACKAGE_DIR", self.package),
+            patch.object(zhihu, "read_url_json", return_value=manifest),
+        ):
+            zhihu.main()
+            self.assertEqual(json.loads(target.read_text()), manifest)
+            original = target.read_bytes()
+            manifest["cli"]["artifacts"]["linux-amd64"]["sha256"] = ""
+            with self.assertRaisesRegex(ValueError, "linux-amd64"):
+                zhihu.main()
+            self.assertEqual(target.read_bytes(), original)
 
     def test_noname_uses_pnpm_hash_helper(self):
         with patch.object(noname, "prefetch_pnpm_deps", return_value=DEPENDENCY_HASH) as fetch:
